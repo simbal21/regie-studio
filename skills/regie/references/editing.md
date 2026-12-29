@@ -30,7 +30,7 @@ Every shot has an identity made of its content, not its number: only what change
 "endkarte": { "sekunden": 3, "farbe": "#101820", "schrift": [ { "text": "Bakery Sommer\nfrom 7 am" } ] },
 "einstellungen": [ { "id": "close", "geschwindigkeit": 0.5,
   "ton": [ { "datei": "line.wav", "art": "sprache", "von": 0.4 } ],
-  "schrift": [ { "text": "Frisch aus dem Ofen.", "art": "untertitel", "von": 0.4, "bis": 2.5 } ] } ]
+  "schrift": [ { "text": "Fresh from the oven.", "art": "untertitel", "von": 0.4, "bis": 2.5 } ] } ]
 ```
 
 - `geschwindigkeit` (shot): 0.25 to 4, or a ramp `[{"t": 0, "faktor": 1}, {"t": 1.5, "faktor": 0.3}]` with `t` in seconds of the shot like `von`/`bis`. Slowing down invents in-between frames with ffmpeg (fast or crossing motion can smear; check it). The clip's own sound follows a constant factor and is muted in a ramp. Not the scene field `tempo`, which changes time in the engine and computes the shot again.

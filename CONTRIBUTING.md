@@ -35,7 +35,7 @@ node --test test/format.test.js           # one file
 ```
 
 ```bash
-cd python && ../.venv-video/bin/python -m unittest test_kette    # one Python file
+cd python && ../.venv-video/bin/python -m unittest test_kette    # one Python file, needs werkzeuge/umgebungen.sh video
 ```
 
 - The full run takes around a quarter of an hour. `test/dienst.test.js` alone takes most of it, so run it last.

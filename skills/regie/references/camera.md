@@ -90,5 +90,5 @@ Never together with moves. `ziel`: point, id or `id.kopf`. `folgt` keeps one obj
 - `kamera-schwenk` warns above 60°/s, in `treibend` and `werbung` above 220°/s. Fine when someone races past the lens, otherwise give it time.
 - Two people: stay on one side of the line between them (`achsensprung`). One runner: stay on one side of the path (`laufrichtung`).
 - Never `stand` in a lane: with a vehicle x, `stand x vorn` is run over as soon as it drives off, `hinten` when it reverses. Beside the lane (`vorn_links`, `vorn_rechts`) or ride along.
-- `kamera-steckt` or something in front of the subject (`davor steht "oven"`, often your own large kit): another side, 10 to 20° are often enough, or a line from `film blickwinkel`, which measures how free each view is.
+- `kamera-steckt` or something in front of the subject (`behind "oven"`, often your own large kit): another side, 10 to 20° are often enough, or a line from `film blickwinkel`, which measures how free each view is.
 - A `pov` owner is out of the picture on purpose and not reported.

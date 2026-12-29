@@ -23,7 +23,7 @@ regie was built in German. The names below are part of the file format, the comm
 | `bereit` | ready: the setup check |
 | `lauf` | run: one rendered version of a scene, in ausgabe/<name>/<hash>/ |
 | `auftrag` `bericht` | job, report of a run |
-| `tiefe` `masken` `umrisse` | depth, masks, outlines |
+| `tiefe` `masken` | depth, masks |
 | `schnittliste` | cut list |
 | `kern` `kette` `nachher` | core (LTX), chain (order of the stages), afterwards (changing a finished video) |
 | `klang` `toene` `ton` | sound |

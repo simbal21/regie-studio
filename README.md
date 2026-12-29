@@ -30,7 +30,7 @@ Claude builds the scene, the camera and the motion, shows you a storyboard, and 
 
 Two finished films. All pictures are AI-generated. **The previews stutter, the films do not.**
 
-**Both are first tries.** One brief for each film, and I asked for no corrections. Claude checked its own work on the way and repainted what failed. If you give Claude more time, you can get better results. I left them like this on purpose: I want to show something realistic, rather the low end of what you can expect.
+**Both are first tries.** One brief for each film, and I asked for no corrections. Claude checked its own work on the way and repainted what failed. If you give Claude more time, you can get better results. I left them like this on purpose: I want to show something realistic, closer to the low end of what you can expect.
 
 ### Launch film: "Do anything"
 
@@ -98,7 +98,7 @@ Claude Code copies the plugin into `~/.claude/plugins/cache/` and installs its t
 | `werkzeuge/umgebungen.sh engine` | browser for the 3D stage. Enough for scenes, grey film and storyboard | about 0.5 GB |
 | `werkzeuge/modelle-laden.sh` | everything for a film: LTX-2.5 paints, Kimodo moves the people. Needs a login first, see [LTX](#ltx) | about 47 GB |
 | `werkzeuge/modelle-laden.sh video-ltx23` | optional: the older LTX-2.3, no login | about 39 GB |
-| `werkzeuge/modelle-laden.sh video-wan` | optional: Wan, for the [slots](#other-models) | about 17 GB |
+| `werkzeuge/modelle-laden.sh video-wan` | optional: Wan, for the [slots](#other-models). `schnell` and `voll` also need `video-ltx23` | about 17 GB |
 
 If a download breaks off, run the same command again. `TROCKEN=1` in front only shows what would run.
 
@@ -167,7 +167,7 @@ How the two films came about: each one started from one written brief. I did not
 This is v1. I want feedback before I refine it.
 
 - The code behind the cliff film as a normal feature: long continuous flights, far depth, its sound.
-- Lettering and transitions.
+- Better lettering and transitions.
 - What you report as missing or broken.
 - **Maybe a fine-tuned model.** If enough people are interested, I would like to tune a video model for this pipeline: native to this way of generating, faster on a local machine, and following the actual 3D elements and their tags more closely. Judging by what already runs locally, I believe good tuning can get close to server models. That is a goal, not a promise. A fine-tune of LTX would fall under the LTX license.
 
