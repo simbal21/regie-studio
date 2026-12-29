@@ -1,0 +1,8 @@
+{ "name": "autobahn", "rhythmus": "treibend", "welt": {"fuellung":"four lane motorway at night after rain, dense traffic"},
+  "szenen": { "jagd": { "sekunden": 5, "objekte": {
+    "taxi": {"form":"vehicle.sedan","text":"yellow taxi!","weg":"0 3.6 20 durch | 1.5 3.4 -20 | 2.8 0 -58 | 5 0 -124 durch"},
+    "truck": {"form":"vehicle.truck","text":"white box truck, wet and dirty","weg":"0 3.6 -22 durch | 5 3.6 -124 durch"} } } },
+  "einstellungen": [
+    "1.8 verfolgen taxi halbtotal 28mm -155° tief hand 0.6 | It closes in on the truck.",
+    "3.4 vorweg taxi halbtotal 35mm hand 0.5 | It swings out.",
+    "5 begleiten taxi halbtotal>total links 28mm | It is past." ] }

@@ -1,0 +1,20 @@
+{
+  "name": "beispiel-massstab", "sekunden": 7, "leben": 1, "stil": "35mm film footage, late golden light, long shadows",
+  "ort": "wide open meadow at the end of summer",
+  "objekte": {
+    "child": {
+      "form": "person.child", "farbe": "#c23b2e",
+      "weg": [{ "t": 0, "ort": [1.6, 0, 5], "durch": true }, { "t": 5.5, "ort": [1.4, 0, 1.5], "verlauf": "bremsend" }],
+      "schaut": [{ "t": 0, "ziel": null }, { "t": 4.5, "ziel": [0, 10, -3] }],
+      "tags": [{ "text": "a small child in a bright red raincoat, seen from behind", "muss": true }]
+    },
+    "tree": { "form": "prop.tree", "ort": [0, 0, -3], "groesse": 3.2, "tags": [{ "text": "an enormous ancient oak tree with a wide crown", "muss": true }] }
+  },
+  "kamera": {
+    "halterung": "crane", "staerke": 0.3,
+    "fahrten": [
+      { "art": "stand", "motiv": "child", "groesse": "halbnah", "seite": "hinten", "mm": 28, "dauer": 1 },
+      { "art": "zurueck", "motiv": ["child", "tree"], "groesse": "halbtotal", "winkel": "tief" }
+    ]
+  }
+}

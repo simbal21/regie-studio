@@ -1,0 +1,19 @@
+node_modules
+.venv*
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+
+# results and models, they appear when you use regie
+ausgabe
+modelle
+*.safetensors
+*.gguf
+*.mp4
+*.mov
+
+# local Claude settings
+.claude/

@@ -1,0 +1,25 @@
+{
+ "name": "platz",
+ "fps": 24,
+ "groesse": [768,512],
+ "look": "kuehler-morgen",
+ "welt": {
+  "leben": 1,
+  "stil": "35mm film footage, soft grey light from the left",
+  "fuellung": {"text":"old town square on market morning, wet cobblestones after rain, light wind, people shopping","ort":"platz"},
+  "objekte": {
+   "mann": {"form":"person.man","besetzung":"man, 52, short grey hair, grey beard, dark red coat, black shirt, dark grey trousers, brown shoes","tags":[{"text":"a middle-aged man in a dark red coat","muss":true}]},
+   "frau": {"form":"person.woman","besetzung":"woman, 26, brown shoulder-length hair, blue raincoat, black jeans, white sneakers","tags":[{"text":"a young woman in a blue raincoat","muss":true}]},
+   "rucksack": {"form":"prop.backpack","groesse":0.8,"an":"frau.ruecken","text":"a small olive canvas backpack"},
+   "tuete": {"form":"prim.cube","groesse":0.22,"an":"mann","teil":"hand_l","ort":[0,-0.16,0],"text":"a paper bakery bag"},
+   "laterne": {"form":"ding.laterne","ort":[-2.7,0,-4.5],"text":"an old iron street lamp"},
+   "bank": {"form":"ding.bank_stadt","ort":[1.9,0,-2.8],"text":"a green wooden bench"},
+   "stuhl": {"form":"ding.cafestuhl","ort":[-1.25,0,2.7],"blick":200,"text":"a cafe chair, beaded with rain"}
+  }
+ },
+ "einstellungen": [
+  {"id":"weit","sekunden":4,"absicht":"Two find each other at the market. Everyone else is busy, only they stop.","objekte":{"mann":{"weg":[{"t":0,"ort":[-1.95,0,0]},{"t":3,"ort":[-0.55,0,0]},{"t":4,"ort":[-0.55,0,0],"gang":"stand","blick":-90}]},"frau":{"weg":[{"t":0,"ort":[1.95,0,0]},{"t":3,"ort":[0.55,0,0]},{"t":4,"ort":[0.55,0,0],"gang":"stand","blick":90}]}},"kamera":"heran mann+frau total>halbtotal 29mm vorn steadicam 0.3"},
+  {"id":"nah","sekunden":2.5,"absicht":"She recognises him. Behind her the market goes on.","ohne":["mann","tuete","rucksack","bank","laterne","stuhl"],"objekte":{"frau":{"ort":[0.55,0,0],"blick":115}},"handlung":{"frau":"0.5.. she smiles in recognition"},"kamera":{"halterung":"dolly","schluessel":[{"t":0,"ort":[-0.35,1.6,1.1],"ziel":[0.53,1.55,0],"mm":52},{"t":2.5,"ort":[-0.2,1.6,0.95],"ziel":[0.53,1.55,0],"mm":52}]}},
+  {"id":"schulter","sekunden":2.5,"absicht":"He saw her long ago and waits to see if she smiles.","ohne":["tuete","rucksack","bank","laterne","stuhl"],"objekte":{"mann":{"ort":[-0.55,0,0],"blick":-90},"frau":{"ort":[0.55,0,0],"blick":90}},"kamera":"schulter mann ueber frau halbnah 45mm hand 0.3","uebergang":{"art":"blende","dauer":0.4}}
+ ]
+}

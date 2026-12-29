@@ -1,0 +1,15 @@
+{
+  "name": "regie",
+  "description": "Direct video shots as 3D scenes and turn them into footage with local video models.",
+  "owner": {
+    "name": "Simon Baltes"
+  },
+  "plugins": [
+    {
+      "name": "regie",
+      "source": "./",
+      "description": "Direct video shots as 3D scenes and turn them into footage with local video models.",
+      "license": "Apache-2.0"
+    }
+  ]
+}

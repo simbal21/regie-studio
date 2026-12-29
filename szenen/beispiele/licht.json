@@ -1,0 +1,21 @@
+{
+  "name": "beispiel-licht", "sekunden": 4, "groesse": [640, 1152], "stil": "35mm film footage, near darkness, one warm bulb, deep contrast",
+  "fuellung": { "text": "back room of an old bar at night, deserted", "dichte": 0.5 },
+  "objekte": {
+    "table": { "form": "ding.holztisch", "ort": [0, 0, -0.1], "text": "a dark scratched wooden table" },
+    "bottle": { "form": "prop.bottle", "farbe": "#a8763e", "auf": "table", "ort": [0, 0, 0], "text": "a bottle of amber whisky with a plain paper label!" },
+    "glass": { "form": "prop.wineglass", "auf": "table", "ort": [0.17, 0, 0.05], "text": "an empty wine glass" },
+    "bulb": {
+      "form": "prim.cylinder", "groesse": 0.07, "ort": [0, 1.28, 0.12], "text": "a bare glowing light bulb",
+      "physik": { "art": "pendel", "laenge": 0.9, "winkel": 14, "richtung": 90, "daempfung": 0.05 }
+    },
+    "cord": { "form": "prim.cylinder", "groesse": [0.012, 0.84, 0.012], "an": "bulb", "ort": [0, 0.07, 0], "text": "a black lamp cable" }
+  },
+  "effekte": {
+    "glow": { "art": "licht", "an": "bulb", "ort": [0, -0.03, 0.05], "radius": [0.05, 2.2], "start": 0, "halten": 4, "farbe": "#ffcf8a", "staerke": 3 }
+  },
+  "kamera": {
+    "halterung": "dolly",
+    "fahrten": [{ "art": "heran", "motiv": [0, 1.06, 0], "groesse": ["halbtotal", "nah"], "winkel": 4, "seite": "vorn", "mm": 60 }]
+  }
+}

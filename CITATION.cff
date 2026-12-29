@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use regie, please cite it as below."
+title: "regie: direct video shots as 3D scenes, painted by a local video model"
+type: software
+authors:
+  - family-names: Baltes
+    given-names: Simon
+version: 1.0.0
+date-released: 2026-12-29
+license: Apache-2.0
+url: "https://github.com/simbal21/regie-studio"
+repository-code: "https://github.com/simbal21/regie-studio"

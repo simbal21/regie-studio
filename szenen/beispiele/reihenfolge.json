@@ -1,0 +1,33 @@
+{
+  "name": "beispiel-reihenfolge", "sekunden": 6, "leben": 0.8, "stil": "35mm film footage, warm afternoon light",
+  "fuellung": "living room, birthday afternoon",
+  "objekte": {
+    "child": {
+      "form": "person.child", "ort": [0, 0, -1.25], "blick": 180, "pose": "sit", "text": "a child sitting very still!",
+      "besetzung": "girl, 10, light brown ponytail, yellow sweater, blue jeans, white sneakers",
+      "schaut": [{ "t": 0, "ziel": "kamera" }, { "t": 3, "ziel": [2.5, 1, 1] }]
+    },
+    "hat": { "form": "prim.cylinder", "groesse": [0.1, 0.14, 0.1], "an": "child.kopf", "ort": [0, 0.05, -0.01], "text": "a paper party hat" },
+    "table": { "form": "furniture.diningTable", "ort": [0, 0, -0.3], "erlaubt_kontakt": ["child"], "text": "a table with a white tablecloth" },
+    "p1": { "form": "prop.plate", "auf": "table", "ort": [-0.55, 0, 0], "text": "a clean white plate" },
+    "p2": { "form": "prop.plate", "auf": "table", "ort": [0.55, 0, 0], "text": "a clean white plate" },
+    "cup1": { "form": "prop.cup", "auf": "table", "ort": [-0.3, 0, 0], "text": "a red paper cup" },
+    "cup2": { "form": "prop.cup", "auf": "table", "ort": [0.3, 0, 0], "text": "a blue paper cup" },
+    "c1": { "form": "ding.stuhl_ess", "ort": [-0.6, 0, 0.75], "blick": 0, "text": "an empty chair" },
+    "c2": { "form": "ding.stuhl_ess", "ort": [0.6, 0, 0.75], "blick": 0, "text": "an empty chair" },
+    "c3": { "form": "ding.stuhl_ess", "ort": [-1.45, 0, -0.3], "blick": -90, "text": "an empty chair" },
+    "c4": { "form": "ding.stuhl_ess", "ort": [1.45, 0, -0.3], "blick": 90, "text": "an empty chair" },
+    "c0": { "form": "ding.stuhl_ess", "ort": [0, 0, -1.25], "blick": 180, "erlaubt_kontakt": ["child"], "text": "a chair" },
+    "balloons": {
+      "form": "prop.balloon", "ort": [0, 0.5, -2.2], "text": "colourful balloons",
+      "schwarm": { "art": "gruppe", "anzahl": 9, "raum": [4, 0.6, 0.4], "streuung": 0.2 }
+    }
+  },
+  "kamera": {
+    "halterung": "dolly",
+    "fahrten": [
+      { "art": "stand", "motiv": "child.kopf", "groesse": "nah", "winkel": 10, "seite": "vorn", "mm": 32, "dauer": 2 },
+      { "art": "zurueck", "motiv": ["child", "c3", "c4"], "groesse": "halbtotal", "winkel": 18 }
+    ]
+  }
+}

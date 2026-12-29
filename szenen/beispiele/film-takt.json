@@ -1,0 +1,99 @@
+{
+  "name": "beispiel-takt", "sprache": "en", "look": "kuehler-morgen", "natuerlich": false,
+  "welt": {
+    "stil": "35mm film footage, cold daylight from high up on the left", "ort": "empty old school gymnasium, worn wooden floor",
+    "leben": 1, "absicht_leer": true,
+    "objekte": {
+      "player": {
+        "form": "person.woman", "besetzung": "athletic woman, 24, dark brown ponytail, faded red t-shirt, black shorts, white sneakers", "ort": [0, 0, 2], "blick": 0,
+        "gelenke": { "shoulderLX": 50, "shoulderRX": 50, "elbowL": -55, "elbowR": -55 },
+        "tags": [{ "text": "a basketball player in a faded red jersey" }]
+      },
+      "ball": {
+        "form": "prop.ball", "groesse": 1.1, "farbe": "#c8743a", "an": "player", "teil": "hand_r", "ort": [-0.12, -0.1, -0.08],
+        "erlaubt_kontakt": ["player"],
+        "tags": [{ "text": "a worn orange basketball" }]
+      },
+      "hoop": { "form": "prop.basketballHoop", "ort": [0, 0, -3], "blick": 180, "tags": [{ "text": "a basketball hoop with a torn net" }] }
+    }
+  },
+  "einstellungen": [
+    {
+      "id": "alone", "sekunden": 4, "absicht": "One person, one task, a lot of empty room. Time to look around.",
+      "objekte": {
+        "player": {
+          "schaut": [{ "t": 0, "ziel": "ball" }, { "t": 1.2, "ziel": [0, 2.6, -2.4] }, { "t": 3, "ziel": "ball" }],
+          "tags": [{ "text": "a basketball player in a faded red jersey", "muss": true }]
+        }
+      },
+      "kamera": { "halterung": "dolly", "fahrten": [{ "art": "heran", "motiv": ["player", "hoop"], "groesse": ["total", "halbtotal"], "seite": 60 }] }
+    },
+    {
+      "id": "hands", "sekunden": 2, "bis": 1.6, "absicht": "Closer: the grip on the ball.",
+      "objekte": { "ball": { "tags": [{ "text": "a worn orange basketball held in both hands", "muss": true }] } },
+      "kamera": {
+        "halterung": "handheld", "staerke": 0.15,
+        "fahrten": [{ "art": "heran", "motiv": [0.05, 1.33, 1.65], "groesse": ["nah", "gross"], "seite": 50 }]
+      }
+    },
+    {
+      "id": "eyes", "sekunden": 2, "von": 0.4, "bis": 1.5, "absicht": "Closer still: she has decided.",
+      "objekte": {
+        "player": {
+          "schaut": [{ "t": 0, "ziel": [0, 2.6, -2.4] }],
+          "tags": [{ "text": "a basketball player in a faded red jersey, sweat on her forehead", "muss": true }]
+        }
+      },
+      "kamera": { "halterung": "handheld", "staerke": 0.15, "fahrten": [{ "art": "heran", "motiv": "player", "groesse": ["gross", "detail"], "seite": 35 }] }
+    },
+    {
+      "id": "rim", "sekunden": 2, "von": 0.6, "bis": 1.3, "absicht": "What she sees. Shortest shot, highest tension.", "ohne": ["ball"],
+      "objekte": { "hoop": { "tags": [{ "text": "a basketball hoop with a torn net", "muss": true }] } },
+      "kamera": {
+        "halterung": "handheld", "staerke": 0.2,
+        "fahrten": [{ "art": "heran", "motiv": [0, 2.65, -2.5], "groesse": ["halbtotal", "amerikanisch"], "winkel": -25, "seite": "vorn" }]
+      }
+    },
+    {
+      "id": "release", "sekunden": 2, "von": 0.3, "bis": 1.2, "absicht": "The peak: everything that was held back goes off.",
+      "objekte": {
+        "player": {
+          "weg": [
+            {
+              "t": 0, "ort": [0, 0, 2], "gang": "stand", "blick": 0,
+              "gelenke": { "shoulderLX": 90, "shoulderRX": 90, "elbowL": -90, "elbowR": -90, "kneeL": 25, "kneeR": 25, "hipLX": 15, "hipRX": 15 }
+            },
+            {
+              "t": 0.6, "ort": [0, 0.12, 1.95], "gang": "stand", "blick": 0, "verlauf": "anziehend",
+              "gelenke": { "shoulderLX": 160, "shoulderRX": 165, "elbowL": -15, "elbowR": -10 }
+            },
+            { "t": 1.1, "ort": [0, 0, 1.9], "gang": "stand", "blick": 0, "gelenke": { "shoulderLX": 140, "shoulderRX": 150 } }
+          ],
+          "tags": [{ "text": "a basketball player in a faded red jersey, seen from behind", "muss": true }]
+        },
+        "ball": { "physik": { "start": 0.6, "ziel": [0, 2.75, -2.4], "dauer": 1 } }
+      },
+      "kamera": {
+        "halterung": "handheld", "staerke": 0.3,
+        "fahrten": [
+          {
+            "art": "stand", "motiv": "player", "groesse": "amerikanisch", "winkel": "tief", "seite": 158, "platz": "links", "kopfraum": 0.38, "mm": 28
+          }
+        ]
+      }
+    },
+    {
+      "id": "after", "sekunden": 5, "absicht": "Long and wide again. The ball runs out, nobody moves, the viewer breathes.",
+      "objekte": {
+        "player": { "gelenke": { "shoulderLX": 0, "shoulderRX": 0, "elbowL": 0, "elbowR": 0 }, "schaut": [{ "t": 0, "ziel": "loose" }] },
+        "loose": {
+          "form": "prop.ball", "groesse": 1.1, "farbe": "#c8743a", "ort": [0, 2.3, -2.4],
+          "physik": { "start": 0, "stoss": [0.5, -3, 0.8], "prall": 0.75 },
+          "tags": [{ "text": "a worn orange basketball bouncing away and rolling to a stop" }]
+        }
+      },
+      "kamera": { "fahrten": [{ "art": "stand", "motiv": ["player", "hoop"], "groesse": 0.7, "winkel": "hoch", "seite": 60 }] },
+      "ohne": ["ball"]
+    }
+  ]
+}

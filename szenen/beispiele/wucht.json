@@ -1,0 +1,42 @@
+{
+  "name": "beispiel-wucht", "sekunden": 4, "leben": 1,
+  "momente": { "hit": 1.375 },
+  "stil": "35mm film footage, hard side light, dusty air", "ort": "old brick warehouse with a concrete floor",
+  "objekte": {
+    "man": {
+      "form": "person.man", "farbe": "#7a3b32",
+      "weg": [
+        { "t": 0, "ort": [-0.9, 0, 0.4], "gang": "stand", "blick": -140 },
+        { "t": "hit+0.15", "ort": [-0.9, 0, 0.4], "gang": "stand", "blick": -140 },
+        { "t": "hit+0.6", "ort": [-1.1, 0, 0.5], "gang": "crouch", "blick": -110, "verlauf": "ruckartig" }
+      ],
+      "tags": [
+        { "text": "a worker in a dark red jacket", "muss": true },
+        { "art": "handlung", "text": "he flinches and throws up an arm to shield his face", "von": "hit+0.1", "bis": "hit+1.2" }
+      ]
+    },
+    "load": {
+      "form": "prop.crate", "ort": [1, 5.2, -0.9], "blick": 20, "groesse": 1.4,
+      "physik": { "start": "hit-1.02", "masse": 300, "prall": 0.1 },
+      "tags": [{ "text": "a heavy wooden shipping crate" }]
+    },
+    "cone": { "form": "prop.trafficCone", "ort": [0.45, 0, 0.5], "physik": { "masse": 3 }, "tags": [{ "text": "an orange traffic cone" }] },
+    "splinters": {
+      "form": "prim.cube", "groesse": 0.06, "ort": [1, 0.1, -0.9],
+      "schwarm": { "art": "bersten", "anzahl": 50, "start": "hit", "tempo": 4 },
+      "tags": [{ "text": "flying wood splinters" }]
+    }
+  },
+  "stoesse": [{ "t": "hit", "ort": [1, 0, -0.9], "staerke": 0.6 }],
+  "effekte": {
+    "dust": {
+      "art": "huelle", "form": "kugel", "ort": [1, 0.2, -0.9], "radius": [0.3, 2.2], "start": "hit", "anstieg": 0.5, "halten": 0.6, "abklingen": 1.4,
+      "text": "a burst of grey dust rolling outward",
+      "verlauf": { "abklingen": "dust hanging in the light, slowly settling" }
+    }
+  },
+  "kamera": {
+    "halterung": "handheld", "staerke": 0.15,
+    "fahrten": [{ "art": "stand", "motiv": [0.1, 1, 0], "groesse": "total", "winkel": "tief", "seite": "vorn", "mm": 30 }]
+  }
+}

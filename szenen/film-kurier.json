@@ -1,0 +1,83 @@
+{
+ "name": "kurier",
+ "rhythmus": "treibend",
+ "welt": {
+  "stil": "35mm film footage, handheld, natural skin and fabric, real street, evening after rain",
+  "licht": {"zeit":"abend","richtung":20,"hoehe":14},
+  "objekte": {
+   "kurierin": {"form":"person.woman","besetzung":"slim woman, 28, light skin, dark brown ponytail, rust-red windbreaker, black cycling trousers, white sneakers","text":"the courier"},
+   "tasche": {"form":"prop.backpack","an":"kurierin.ruecken","text":"big square orange courier backpack"}
+  },
+  "fuellung": "old town street with small shops and cafes, evening after rain, people heading home"
+ },
+ "szenen": {
+  "bank": {
+   "sekunden": 8,
+   "seed": 4,
+   "rhythmus": "erzaehlend",
+   "momente": {"griff":3.8},
+   "objekte": {
+    "bank": {"form":"ding.bank_stadt","ort":[-2.6,0,-1],"blick":-90,"text":"wooden bench","erlaubt_kontakt":["alter","koffer","hut_hand"]},
+    "alter": {"form":"person.man","besetzung":"old man, 74, white hair, dark grey jacket, brown trousers, brown shoes","text":"the old man","weg":"0 -2.45 -.35 sit blick -90 halten .25 | 1 -2.05 .1 stand blick 180 | 2.3 -1.9 1.8 walk | 5.2 -.5 8.3 jog | 5.7 .4 8.4 walk","bis":5.7},
+    "koffer": {"form":"prop.suitcase","an":"alter.handL","text":"small brown leather suitcase","groesse":0.75},
+    "hut": {"form":"prop.hat","auf":"bank","ort":[-2.6,0,-1.6],"bis":"griff","text":"black felt hat"},
+    "hut_hand": {"form":"prop.hat","an":"kurierin.handR","von":"griff","text":"black felt hat"},
+    "kurierin": {"weg":"0 -1.7 -10 jog durch | 3.3 -1.9 -2.2 | griff -1.9 -1.6 stand blick 90 | 4.7 -1.8 -1.5 stand blick 180 | 5.6 -1.7 -1.3 stand | 7.9 -.9 10 run anziehend durch","schaut":"0 0 1.5 10 | 2.6 hut | 4.3 alter | 5.6 bus"},
+    "bus": {"form":"vehicle.bus","weg":"0 1.4 -20 durch | 3.6 1.4 4 bremsend | 6 1.4 4 | 8 1.4 14 anziehend durch","text":"red city bus","erlaubt_kontakt":["alter","koffer"]}
+   },
+   "handlung": {"alter":"..1 he gets up from the bench | 1.. he hurries to the bus and climbs in","kurierin":"2.4..3.3 she notices the hat | 3.3..4.4 she bends down and picks up the hat | 4.4..5.6 she looks after him | 5.6.. she sprints off"}
+  },
+  "ecke": {
+   "sekunden": 7.2,
+   "seed": 11,
+   "momente": {"rad":1.6,"treffer":2.05,"griff":5.1},
+   "objekte": {
+    "kurierin": {"weg":"0 -5.6 -7 run durch | .85 -1.2 -6.6 | 1.2 0 -5.4 | 1.6 .4 -3.5 | 1.85 -.4 -2.5 ausweichen_l | 2.08 -.8 -1.5 stolpern | 2.4 -.5 -.3 hand_boden | 2.9 0 1.1 hochdruecken | 3.4 .25 3.2 vorgebeugt | 4.9 1.25 6.7 | 5.15 1.35 6.9 crouch | 7.2 .3 15 run durch","schaut":"1.25 rad | 1.95 kiste3 | 2.5 hut | 5.4 .3 1.6 24"},
+    "hut": {"form":"prop.hat","an":"kurierin.handL","bis":"griff","physik":{"start":"treffer","ziel":[1.45,0.05,7.2],"dauer":1.6,"drall":[40,520,0]},"text":"black felt hat"},
+    "hut_hand": {"form":"prop.hat","an":"kurierin.handR","von":"griff","text":"black felt hat"},
+    "rad": {"form":"vehicle.bicycle","weg":"0 .7 8.2 durch | 1.5 .7 -1.1 | 1.95 1.1 -3.7 rollen -14 | 2.5 1.5 -6.4 rollen 8 | 4 .9 -14 rollen 0 durch","text":"black city bicycle"},
+    "radler": {"form":"person.man","an":"rad","ort":[0,0.12,0.12],"pose":"sit","gelenke":"lenker","besetzung":"bearded man, 45, short dark brown hair, green rain jacket, blue jeans, brown boots","text":"the cyclist"},
+    "kiste": {"form":"ding.obstkiste","groesse":1.33,"ort":[-1.2,0,-1.35],"blick":-90,"stapel":[3,2],"erlaubt_kontakt":["kurierin","tasche"],"text":"wooden fruit crate"},
+    "wagen": {"form":"vehicle.van","weg":"3 3.1 30 durch | 5.6 3.1 -4 durch","text":"white delivery van"}
+   },
+   "stoesse": [{"t":"treffer-0.05","ort":[-1.1,0.6,-1.3],"staerke":0.35}],
+   "handlung": {"kurierin":"..rad she sprints around the corner, a hat in her hand | rad..treffer she twists sideways to dodge the bicycle | treffer..3 she stumbles over the crates and catches herself | 3..griff she chases the hat | griff.. she runs on, the hat in her hand"},
+   "fuellung": "corner of a narrow old town street with a side alley, market day, evening"
+  },
+  "halte": {
+   "sekunden": 13,
+   "seed": 7,
+   "rhythmus": "erzaehlend",
+   "momente": {"ab":2.4,"gabe":9.6,"auf":10.8},
+   "objekte": {
+    "bus": {"form":"vehicle.bus","weg":"0 1.4 2 | ab 1.4 2 | 8 1.4 26 anziehend durch","text":"red city bus"},
+    "haeuschen": {"form":"prop.busShelter","ort":[-2.6,0,5.4],"blick":-90,"text":"bus shelter"},
+    "kurierin": {"weg":"0 -1.5 -17 run durch | 2.4 -1 -4.6 | 3.6 -.7 .4 | 4.3 -.6 1.6 stand bremsend | 6.8 -.6 1.6 blick -90 | 8.8 3.6 1.9 jog | 9.2 3.7 1.9 stand blick -90","schaut":"0 bus | 6.2 alter"},
+    "hut_hand": {"form":"prop.hat","an":"kurierin.handR","bis":"gabe","text":"black felt hat"},
+    "hut_alt": {"form":"prop.hat","an":"alter.handR","von":"gabe","bis":"auf","text":"black felt hat"},
+    "hut_kopf": {"form":"prop.hat","an":"alter.kopf","von":"auf","text":"black felt hat"},
+    "alter": {"form":"person.man","besetzung":"old man, 74, white hair, dark grey jacket, brown trousers, brown shoes","text":"the old man","ort":[4.7,0,2],"blick":90,"schaut":"kurierin"},
+    "koffer": {"form":"prop.suitcase","an":"alter.handL","text":"small brown leather suitcase","groesse":0.75}
+   },
+   "handlung": {"kurierin":"..4.4 she sprints after the bus | 4.4..6.2 she stands out of breath | 6.2..8.8 she sees him and laughs | 8.8.. she hands him the hat","alter":"gabe..auf he takes his hat | auf.. he puts it on and smiles"}
+  }
+ },
+ "einstellungen": [
+  {"bis":2.3,"absicht":"His bus comes, he gets up. The hat stays behind.","kamera":{"halterung":"handheld","staerke":0.2,"schluessel":[{"t":0,"ort":[-2.2,0.72,-2.75],"ziel":[-2.42,1,-0.5],"mm":18},{"t":2.3,"ort":[-2.35,0.68,-2.55],"ziel":[-2.45,0.9,-0.5],"mm":18}]}},
+  "3.5 vorweg kurierin halbnah>nah 50mm -20° | She passes and sees it.",
+  {"bis":4.3,"absicht":"Her hand takes it.","kamera":{"halterung":"handheld","staerke":0.3,"schluessel":[{"t":3.5,"ort":[-2.75,1,0.2],"ziel":[-2.2,0.72,-1.6],"mm":24},{"t":4.3,"ort":[-2.7,1.05,0],"ziel":[-1.75,0.9,-1.6],"mm":26}]}},
+  "5.5 schulter alter ueber kurierin halbtotal 35mm | He is already getting on.",
+  {"bis":7.5,"rhythmus":"treibend","absicht":"She sprints off, past us.","kamera":"stand kurierin halbtotal 24mm froschperspektive vorn_rechts"},
+  {"szene":"ecke","von":0.5,"bis":2.1,"absicht":"Shortcut: round the corner, a bicycle, she throws herself aside.","kamera":"vorweg kurierin halbtotal>halbnah 35mm tief -35° hand 0.5"},
+  "3.05 stand kurierin 65% 24mm froschperspektive -45° blickraum hand 0.4 | Crates fly, she catches herself.",
+  {"bis":4,"absicht":"The hat sails onto the road, she goes after it.","kamera":{"halterung":"handheld","staerke":0.4,"schluessel":[{"t":3.05,"ort":[1.9,0.3,9.8],"ziel":[0.5,1.2,2],"mm":40},{"t":4,"ort":[1.8,0.2,9.1],"ziel":[1.2,0.45,6],"mm":35}]}},
+  {"bis":5.5,"absicht":"A van races past, she snatches it up behind it.","kamera":{"halterung":"handheld","staerke":0.5,"schluessel":[{"t":4,"ort":[0.3,0.24,5.9],"ziel":[1.7,0.6,9],"mm":24},{"t":4.9,"ort":[0.35,0.28,5.8],"ziel":[1.4,0.4,7.4],"mm":24},{"t":5.5,"ort":[0.4,0.5,5.4],"ziel":"kurierin.kopf","mm":24}]}},
+  "6.9 vorweg kurierin.kopf halbnah>gross 40mm 6° hand 0.5 | On, faster.",
+  {"szene":"halte","bis":1.6,"absicht":"The bus is still there.","kamera":"verfolgen kurierin halbtotal>halbnah 24mm tief hinten hand 0.6"},
+  "3 begleiten kurierin halbnah 28mm rechts hand 0.5 | It pulls away.",
+  "4.9 heran kurierin.kopf nah 40mm 12° | Too late.",
+  {"bis":7,"absicht":"The bus clears the street: there he is.","kamera":{"halterung":"handheld","staerke":0.35,"schluessel":[{"t":4.9,"ort":[-2.3,1.55,0.55],"ziel":[4.7,1.2,2],"mm":35},{"t":7,"ort":[-2,1.5,0.6],"ziel":[4.7,1.2,2],"mm":45}]}},
+  "8.1 vorweg kurierin.kopf nah 65mm 20° | She laughs.",
+  "ende heran kurierin+alter halbtotal>nah 50mm hinten | She gives him the hat, he puts it on."
+ ]
+}

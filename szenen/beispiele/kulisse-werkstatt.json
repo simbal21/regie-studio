@@ -1,0 +1,260 @@
+{
+ "name": "kulisse-werkstatt",
+ "sekunden": 4,
+ "stil": "35mm film footage, warm lamp light",
+ "ort": "cramped studio apartment with a kitchen corner, evening",
+ "objekte": {
+  "frau": {
+   "form": "person.woman",
+   "ort": [
+    -0.6,
+    0,
+    -0.1
+   ],
+   "blick": 200,
+   "leben": 1,
+   "tags": [
+    {
+     "text": "a young woman in a knitted rust sweater and jeans",
+     "muss": true
+    }
+   ]
+  },
+  "mann": {
+   "form": "person.man",
+   "weg": [
+    {
+     "t": 0,
+     "ort": [
+      1.2,
+      0,
+      -0.7
+     ]
+    },
+    {
+     "t": 4,
+     "ort": [
+      0.5,
+      0,
+      -0.4
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "text": "an older man in a grey cardigan carrying a box",
+     "muss": true
+    }
+   ]
+  },
+  "regale": {
+   "kulisse": "regalwand",
+   "ort": [
+    -1,
+    0,
+    -2.8
+   ],
+   "mass": [
+    2.9,
+    2.8,
+    0.8
+   ],
+   "dichte": 0.95,
+   "look": "wooden shelves packed with belongings"
+  },
+  "bilder": {
+   "kulisse": "bilderwand",
+   "ort": [
+    1.47,
+    0,
+    -2.8
+   ],
+   "mass": [
+    2.05,
+    2.8,
+    0.9
+   ],
+   "dichte": 1,
+   "seed": 5,
+   "look": "wall full of framed pictures"
+  },
+  "kueche": {
+   "kulisse": "kueche",
+   "ort": [
+    -2.45,
+    0,
+    -0.7
+   ],
+   "blick": 90,
+   "mass": [
+    4.2,
+    2.8,
+    0.9
+   ],
+   "dichte": 1,
+   "look": "old enamel kitchen"
+  },
+  "buero": {
+   "kulisse": "schreibtisch",
+   "ort": [
+    2.45,
+    0,
+    -0.7
+   ],
+   "blick": -90,
+   "mass": [
+    4.2,
+    2.8,
+    1
+   ],
+   "dichte": 1,
+   "look": "overloaded work desk"
+  },
+  "mitte": {
+   "kulisse": "eigen",
+   "ort": [
+    0.9,
+    0,
+    0.8
+   ],
+   "blick": -15,
+   "mass": [
+    1.8,
+    1.2,
+    1.4
+   ],
+   "seed": 8,
+   "teile": [
+    {
+     "teil": "teppich",
+     "regel": "streu",
+     "anzahl": 1
+    },
+    {
+     "teil": "karton",
+     "regel": "stapel",
+     "anzahl": 2
+    },
+    {
+     "teil": "buchstapel",
+     "regel": "streu",
+     "anzahl": 3
+    },
+    {
+     "teil": "korb",
+     "regel": "streu",
+     "anzahl": 1
+    },
+    {
+     "teil": "papier",
+     "regel": "streu",
+     "anzahl": 5
+    },
+    {
+     "teil": "kabel_boden",
+     "regel": "streu",
+     "anzahl": 2
+    }
+   ],
+   "look": "clutter on the floor"
+  },
+  "vorn": {
+   "kulisse": "vordergrund",
+   "ort": [
+    0,
+    0,
+    2.1
+   ],
+   "mass": [
+    2.4,
+    1.2,
+    0.5
+   ],
+   "dichte": 0.9,
+   "seed": 2,
+   "teile": [
+    {
+     "teil": {
+      "name": "leinwand",
+      "text": "leaning canvases",
+      "formen": [
+       [
+        "quader",
+        0,
+        0,
+        0,
+        0.5,
+        0.7,
+        0.05
+       ],
+       [
+        "quader",
+        0.08,
+        0,
+        0.08,
+        0.45,
+        0.6,
+        0.05
+       ],
+       [
+        "quader",
+        -0.06,
+        0,
+        0.16,
+        0.35,
+        0.45,
+        0.05
+       ]
+      ]
+     },
+     "regel": "streu",
+     "anzahl": 2
+    }
+   ],
+   "look": "blurred clutter close to the lens",
+   "ohne": [
+    "pfosten",
+    "gelaender",
+    "farn",
+    "laub",
+    "eimer"
+   ],
+   "dazu": [
+    "stuhl",
+    "topfpflanze"
+   ]
+  }
+ },
+ "kamera": {
+  "schluessel": [
+   {
+    "t": 0,
+    "ort": [
+     0.1,
+     1.55,
+     4.1
+    ],
+    "ziel": [
+     0,
+     1.05,
+     -0.5
+    ],
+    "mm": 26
+   },
+   {
+    "t": 4,
+    "ort": [
+     -0.2,
+     1.5,
+     3.8
+    ],
+    "ziel": [
+     0,
+     1.05,
+     -0.5
+    ],
+    "mm": 26
+   }
+  ]
+ }
+}

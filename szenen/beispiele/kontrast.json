@@ -1,0 +1,24 @@
+{
+  "name": "beispiel-kontrast", "sekunden": 5, "stil": "35mm film footage, cool overcast light, muted greys",
+  "ort": "railway station concourse at rush hour, worn stone tiles",
+  "objekte": {
+    "woman": {
+      "form": "person.woman", "ort": [0, 0, 0], "blick": 180, "text": "a woman standing completely still!",
+      "besetzung": "woman, 34, dark brown hair, mustard yellow coat, grey scarf, black trousers, black ankle boots",
+      "schaut": "0 -3 1.4 4 | 2.6 kamera"
+    },
+    "left": { "form": "person.man", "besetzung": "charcoal coat, dark grey trousers, black shoes", "schwarm": { "art": "gruppe", "anzahl": 8, "raum": [2, 0, 12] }, "weg": "0 -4 -2 durch | 5 3 -2 durch", "text": "men on their way home in dark coats and grey suits" },
+    "right": { "form": "person.woman", "besetzung": "black jacket, grey trousers, black boots", "schwarm": { "art": "gruppe", "anzahl": 8, "raum": [1.5, 0, 12] }, "weg": "0 4 -4.2 durch | 5 -3 -4.2 durch", "text": "women of different ages in black and grey" },
+    "slow": { "form": "person.elderly", "besetzung": "grey hair, dark brown coat, grey trousers, black shoes", "schwarm": { "art": "gruppe", "anzahl": 3, "raum": [0.8, 0, 8] }, "weg": "0 1.5 -3.1 durch | 5 -1.2 -3.1 durch", "text": "old people in no hurry" },
+    "kids": { "form": "person.child", "besetzung": "dark grey anorak, grey trousers, black shoes", "schwarm": { "art": "gruppe", "anzahl": 3, "raum": [0.8, 0, 5] }, "weg": "0 -2.6 -1.2 durch | 5 2.4 -1.2 durch", "text": "schoolchildren in dark anoraks" },
+    "late": { "form": "person.man", "besetzung": "man, 40, short brown hair, charcoal suit, black shoes", "weg": "0 6 -5.6 run durch | 5 -7 -5.6 run durch", "text": "a man running for his train" },
+    "case": { "form": "prop.suitcase", "groesse": 0.8, "an": "late.handR", "text": "a small grey suitcase" },
+    "front": { "form": "person.man", "besetzung": "black coat, black trousers, black shoes", "schwarm": { "art": "gruppe", "anzahl": 3, "raum": [0.2, 0, 12] }, "weg": "0 -2.2 1.6 durch | 5 5.8 1.6 durch", "text": "dark coats crossing close to the camera" },
+    "hall": { "form": "prim.wall", "groesse": [8, 3, 2], "ort": [0, 0, -14], "text": "a grimy tiled station wall" },
+    "shutters": { "form": "ding.rollladen", "groesse": 1.6, "ort": [3.2, 0.9, -13.8], "blick": 180, "text": "a closed ticket window with a grey shutter" },
+    "board": { "form": "ding.aufsteller", "ort": [0.9, 0, -8.6], "blick": 200, "text": "a chalkboard sign" },
+    "bin": { "form": "ding.tonne", "ort": [2.6, 0, -9.5], "text": "a dented metal bin" },
+    "kiosk": { "form": "prop.kiosk", "ort": [-3.4, 0, -9.5], "blick": 180, "text": "a small coffee kiosk with dim bulbs" }
+  },
+  "kamera": "heran woman halbtotal>halbnah vorn 70mm"
+}

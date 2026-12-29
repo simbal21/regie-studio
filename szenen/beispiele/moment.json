@@ -1,0 +1,35 @@
+{
+  "name": "beispiel-moment", "sekunden": 3, "leben": 1,
+  "momente": { "hit": 1.5 },
+  "stil": "35mm film footage, bright summer afternoon", "ort": "garden party on a green lawn",
+  "objekte": {
+    "child": {
+      "form": "person.child", "besetzung": "girl, 10, long dark brown hair, teal t-shirt, blue jeans, white sneakers",
+      "weg": [
+        { "t": 0, "ort": [-1.3, 0, 0.1], "gang": "stand", "blick": -90, "gelenke": { "shoulderRX": 70, "elbowR": -70 } },
+        { "t": 0.85, "ort": [-1.3, 0, 0.1], "gang": "stand", "blick": -90, "gelenke": { "shoulderRX": 150, "elbowR": -80, "torsoX": 8 } },
+        { "t": 1.15, "ort": [-1.2, 0, 0.1], "gang": "stand", "blick": -90, "verlauf": "ruckartig", "gelenke": { "shoulderRX": 80, "torsoX": -12 } },
+        { "t": "hit+0.35", "ort": [-1.2, 0, 0.1], "gang": "stand", "blick": -90 },
+        {
+          "t": "hit+0.75", "ort": [-1.2, 0, 0.1], "gang": "stand", "blick": -90, "verlauf": "ueberschwingen",
+          "gelenke": { "shoulderLX": 165, "shoulderRX": 165 }
+        }
+      ],
+      "tags": [{ "text": "a girl throwing a ball", "muss": true }, { "art": "handlung", "text": "she throws both arms up in triumph", "von": "hit+0.35" }]
+    },
+    "table": { "form": "furniture.sideTable", "ort": [0.8, 0, 0], "groesse": 1.2, "tags": [{ "text": "a small wooden garden table" }] },
+    "ball": {
+      "form": "prop.ball", "groesse": 0.8, "an": "child", "teil": "hand_r", "ort": [0, -0.08, 0],
+      "physik": { "start": 1.1, "ziel": "can_c", "dauer": 0.4, "masse": 2 },
+      "tags": [{ "text": "a red rubber ball", "muss": true, "bis": "hit" }]
+    },
+    "can_a": { "form": "prim.cylinder", "groesse": 0.2, "ort": [0.67, 0.665, 0], "physik": { "masse": 0.2 }, "tags": [{ "text": "a dented tin can" }] },
+    "can_b": { "form": "prim.cylinder", "groesse": 0.2, "ort": [0.91, 0.665, 0], "physik": { "masse": 0.2 }, "tags": [{ "text": "a dented tin can" }] },
+    "can_c": { "form": "prim.cylinder", "groesse": 0.2, "ort": [0.79, 0.865, 0], "physik": { "masse": 0.2 }, "tags": [{ "text": "a dented tin can" }] }
+  },
+  "tempo": [{ "von": "hit-0.1", "bis": "hit+0.4", "faktor": 0.2 }],
+  "kamera": {
+    "halterung": "steadicam", "staerke": 0.2,
+    "fahrten": [{ "art": "stand", "motiv": [0.1, 0.95, 0], "groesse": 0.48, "seite": "vorn", "mm": 40 }]
+  }
+}

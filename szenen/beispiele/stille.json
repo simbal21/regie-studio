@@ -1,0 +1,17 @@
+{
+  "name": "beispiel-stille", "sekunden": 6, "leben": 0.6, "stil": "35mm film footage, soft grey window light, muted colours",
+  "fuellung": { "text": "small old kitchen in the early morning, lived in for forty years", "ohne": ["insel"] },
+  "objekte": {
+    "man": {
+      "form": "person.man", "ort": [-0.75, 0, 0], "blick": -90, "pose": "sit", "text": "an old man, hands resting in his lap!",
+      "besetzung": "old man, 78, short white hair, stubble, grey cardigan, brown trousers, brown slippers",
+      "schaut": [{ "t": 0, "ziel": "pot" }, { "t": 3.4, "ziel": [1.15, 1.35, 0] }],
+      "tags": [{ "art": "handlung", "text": "he slowly lifts his head and looks at the empty place across the table", "von": 3.3, "bis": 5 }]
+    },
+    "stool": { "form": "ding.stuhl_holz", "ort": [-0.75, 0, 0], "blick": -90, "erlaubt_kontakt": ["man"], "text": "a plain wooden chair" },
+    "table": { "form": "ding.holztisch", "ort": [0.15, 0, 0], "erlaubt_kontakt": ["man"], "text": "a worn wooden kitchen table" },
+    "pot": { "form": "ding.kanne", "auf": "table", "ort": [0.05, 0, 0.05], "text": "a dented coffee pot" },
+    "empty": { "form": "ding.stuhl_holz", "ort": [1.15, 0, 0], "blick": 90, "text": "an empty wooden chair, pulled out a little" }
+  },
+  "kamera": { "fahrten": [{ "art": "stand", "motiv": ["man", "empty"], "groesse": "halbtotal", "seite": "vorn", "winkel": 9 }] }
+}

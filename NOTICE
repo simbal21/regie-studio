@@ -1,0 +1,36 @@
+regie
+Copyright 2026 Simon Baltes (https://github.com/simbal21)
+
+This product was created by Simon Baltes and is licensed under the Apache
+License, Version 2.0 (see LICENSE).
+
+------------------------------------------------------------------------
+This product includes software and data from other projects. Their full
+license texts are in licenses/ and in vendor/blockout/. Details, and what
+is only downloaded during setup, are in THIRD_PARTY.md.
+
+vendor/blockout (Apache-2.0), its NOTICE carried over unchanged:
+
+  Blockout — a previs tool for AI-native filmmaking
+  Copyright 2026 Sam Wasserman
+  https://wassermanproductions.com · https://wasserman.ai
+
+  This product was created by Sam Wasserman. If you use, fork, or
+  redistribute this software or derivative works, you must retain this
+  NOTICE file and credit "Sam Wasserman (wassermanproductions.com)" in
+  your documentation and any about/credits surface, per Section 4(d) of
+  the Apache License 2.0.
+
+vorrat/koerper, skeleton: SOMA-X (Apache-2.0)
+  Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+vorrat/koerper, body shapes: computed with Anny (code Apache-2.0)
+  Anny, Copyright (C) 2025 NAVER Corporation. All Rights Reserved.
+
+vorrat/dinge, branch skeletons of trees and bushes: ez-tree (MIT)
+  Copyright (c) 2024 Daniel Greenheck
+
+python/wan.py is modelled on FastVideo (Apache-2.0,
+https://github.com/hao-ai-lab/FastVideo), Wan2.2 (Apache-2.0,
+https://github.com/Wan-Video/Wan2.2) and taehv (MIT,
+Copyright (c) 2025 Ollin Boer Bohan).

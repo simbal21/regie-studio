@@ -1,0 +1,200 @@
+{
+ "groesse": [
+  512,
+  256
+ ],
+ "oben": 0.5625,
+ "himmel": [
+  {
+   "name": "nacht",
+   "sonne": [
+    0.4092,
+    15.8
+   ],
+   "gerichtet": 0.894,
+   "quelle": "https://polyhaven.com/a/cobblestone_street_night",
+   "urheber": [
+    "Greg Zaal",
+    "Jenelle van Heerden"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.78,
+    0.97
+   ]
+  },
+  {
+   "name": "daemmerung",
+   "sonne": [
+    0.6006,
+    17.2
+   ],
+   "gerichtet": 0.933,
+   "quelle": "https://polyhaven.com/a/blaubeuren_night",
+   "urheber": [
+    "Andreas Mischok"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.42,
+    0.6
+   ]
+  },
+  {
+   "name": "abend",
+   "sonne": [
+    0.624,
+    7.4
+   ],
+   "gerichtet": 0.001,
+   "quelle": "https://polyhaven.com/a/spree_bank",
+   "urheber": [
+    "Alexander Scholten"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.39,
+    0.58
+   ]
+  },
+  {
+   "name": "morgen",
+   "sonne": [
+    0.4287,
+    10.9
+   ],
+   "gerichtet": 0.001,
+   "quelle": "https://polyhaven.com/a/venice_dawn_1",
+   "urheber": [
+    "Greg Zaal",
+    "Rico Cilliers"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.2,
+    0.65
+   ]
+  },
+  {
+   "name": "mittag",
+   "sonne": [
+    0.6006,
+    53.1
+   ],
+   "gerichtet": 0.827,
+   "quelle": "https://polyhaven.com/a/wide_street_01",
+   "urheber": [
+    "Sergej Majboroda"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.62,
+    0.38
+   ]
+  },
+  {
+   "name": "nachmittag",
+   "sonne": [
+    0.6006,
+    28.5
+   ],
+   "gerichtet": 0.899,
+   "quelle": "https://polyhaven.com/a/venetian_crossroads",
+   "urheber": [
+    "Greg Zaal",
+    "Rico Cilliers"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bedeckt",
+   "sonne": [
+    0.4248,
+    48.9
+   ],
+   "gerichtet": 0.002,
+   "quelle": "https://polyhaven.com/a/urban_street_01",
+   "urheber": [
+    "Andreas Mischok"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.65,
+    0.1
+   ]
+  },
+  {
+   "name": "innen",
+   "sonne": [
+    0.5674,
+    17.2
+   ],
+   "gerichtet": 0.002,
+   "quelle": "https://polyhaven.com/a/lebombo",
+   "urheber": [
+    "Greg Zaal"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "natur",
+   "sonne": [
+    0.5947,
+    48.2
+   ],
+   "gerichtet": 0.629,
+   "quelle": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+   "urheber": [
+    "Greg Zaal",
+    "Jarod Guest"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "studio",
+   "sonne": [
+    0.6123,
+    43.2
+   ],
+   "gerichtet": 0.08,
+   "quelle": "https://polyhaven.com/a/brown_photostudio_02",
+   "urheber": [
+    "Sergej Majboroda"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "nachtland",
+   "sonne": [
+    0.2822,
+    6.7
+   ],
+   "gerichtet": 0.361,
+   "quelle": "https://polyhaven.com/a/moonless_golf",
+   "urheber": [
+    "Greg Zaal"
+   ],
+   "lizenz": "CC0-1.0",
+   "blick": [
+    0.4,
+    0.4
+   ]
+  }
+ ]
+}

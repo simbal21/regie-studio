@@ -1,0 +1,52 @@
+{
+  "name": "beispiel-blick", "sprache": "en", "look": "natuerlich",
+  "welt": {
+    "stil": "35mm film footage, blue dusk, one warm street lamp", "fuellung": "quiet small town street at dusk after rain, deserted",
+    "leben": 0.8,
+    "objekte": {
+      "man": {
+        "form": "person.man", "besetzung": "man, 48, short grey-brown hair, stubble, brown corduroy jacket, grey trousers, brown shoes", "ort": [0, 0, 0], "blick": 180, "pose": "sit",
+        "tags": [{ "text": "a tired man in a brown corduroy jacket" }]
+      },
+      "seat": { "form": "prop.bench", "ort": [0.3, 0, -0.1], "blick": 180, "erlaubt_kontakt": ["man"], "tags": [{ "text": "a metal bench" }] },
+      "lamp": { "form": "prop.streetlightSingle", "ort": [6.6, 0, 1.2], "blick": 90, "tags": [{ "text": "a street lamp with a warm light" }] },
+      "suitcase": {
+        "form": "prop.suitcase", "ort": [5.6, 0, 1.6], "blick": 60, "farbe": "#8c2f2f",
+        "tags": [{ "text": "an old red leather suitcase standing alone on the wet pavement" }]
+      }
+    }
+  },
+  "einstellungen": [
+    {
+      "id": "look", "sekunden": 3, "absicht": "He notices something we cannot see yet.",
+      "objekte": {
+        "man": {
+          "schaut": [{ "t": 0, "ziel": [0.3, 0.3, 1.5] }, { "t": 1.5, "ziel": "suitcase" }],
+          "tags": [
+            { "text": "a tired man in a brown corduroy jacket", "muss": true },
+            { "art": "handlung", "text": "he raises his head and stares past the camera to the right", "von": 1.4 }
+          ]
+        }
+      },
+      "kamera": { "halterung": "dolly", "fahrten": [{ "art": "heran", "motiv": "man", "groesse": ["halbtotal", "halbnah"], "seite": 20, "platz": "links" }] }
+    },
+    {
+      "id": "object", "sekunden": 2.5, "absicht": "What he sees. This shot alone decides what his face means.",
+      "objekte": { "suitcase": { "tags": [{ "text": "an old red leather suitcase standing alone on the wet pavement", "muss": true }] } },
+      "kamera": { "halterung": "handheld", "staerke": 0.1, "fahrten": [{ "art": "pov", "motiv": "man", "nach": "suitcase", "groesse": "total" }] }
+    },
+    {
+      "id": "answer", "sekunden": 4, "absicht": "The same face, closer. Nobody explains; the viewer connects the two.",
+      "objekte": {
+        "man": {
+          "schaut": [{ "t": 0, "ziel": "suitcase" }, { "t": 2.4, "ziel": [0.4, 0.2, 1.5] }],
+          "tags": [
+            { "text": "a tired man in a brown corduroy jacket", "muss": true },
+            { "art": "handlung", "text": "he swallows, then slowly lowers his eyes", "von": 2, "bis": 3.6 }
+          ]
+        }
+      },
+      "kamera": { "halterung": "dolly", "fahrten": [{ "art": "heran", "motiv": "man.kopf", "groesse": ["nah", "gross"], "seite": 20, "platz": "links" }] }
+    }
+  ]
+}

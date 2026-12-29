@@ -1,0 +1,33 @@
+{
+  "name": "regie",
+  "version": "1.0.0",
+  "displayName": "regie",
+  "description": "Direct video shots as 3D scenes: the engine fixes position, timing and camera, a local video model paints them.",
+  "author": {
+    "name": "Simon Baltes",
+    "url": "https://github.com/simbal21"
+  },
+  "homepage": "https://github.com/simbal21/regie-studio",
+  "repository": "https://github.com/simbal21/regie-studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "3d",
+    "storyboard",
+    "film",
+    "local-models",
+    "apple-silicon"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": {
+    "regie": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/src/mcp.js"
+      ],
+      "env": {
+        "REGIE_ORDNER": "${CLAUDE_PROJECT_DIR}"
+      }
+    }
+  }
+}

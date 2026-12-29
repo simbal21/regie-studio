@@ -1,0 +1,416 @@
+{
+ "kachel": 512,
+ "stoffe": [
+  {
+   "name": "ziegel",
+   "meter": 1.0,
+   "mittel": [
+    0.1544,
+    0.0968,
+    0.0797
+   ],
+   "rau": 0.534,
+   "quelle": "https://polyhaven.com/a/red_brick_03",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "bruchstein",
+   "meter": 1.5,
+   "mittel": [
+    0.256,
+    0.1832,
+    0.1108
+   ],
+   "rau": 0.708,
+   "quelle": "https://polyhaven.com/a/rustic_stone_wall_02",
+   "urheber": [
+    "Amal Kumar"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "kopfstein",
+   "meter": 1.5,
+   "mittel": [
+    0.2848,
+    0.2323,
+    0.1512
+   ],
+   "rau": 0.629,
+   "quelle": "https://polyhaven.com/a/cobblestone_floor_04",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "asphalt",
+   "meter": 3.0,
+   "mittel": [
+    0.107,
+    0.1053,
+    0.0927
+   ],
+   "rau": 0.772,
+   "quelle": "https://polyhaven.com/a/asphalt_02",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "putz",
+   "meter": 2.0,
+   "mittel": [
+    0.4146,
+    0.3731,
+    0.3578
+   ],
+   "rau": 0.921,
+   "quelle": "https://polyhaven.com/a/painted_plaster_wall",
+   "urheber": [
+    "Amal Kumar"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "putzgrau",
+   "meter": 1.5,
+   "mittel": [
+    0.3036,
+    0.2816,
+    0.2232
+   ],
+   "rau": 0.834,
+   "quelle": "https://polyhaven.com/a/plaster_grey_04",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "beton",
+   "meter": 3.0,
+   "mittel": [
+    0.6396,
+    0.5053,
+    0.3632
+   ],
+   "rau": 0.621,
+   "quelle": "https://polyhaven.com/a/concrete_wall_003",
+   "urheber": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "estrich",
+   "meter": 3.0,
+   "mittel": [
+    0.0916,
+    0.0928,
+    0.0873
+   ],
+   "rau": 0.543,
+   "quelle": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "urheber": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "bretter",
+   "meter": 1.8,
+   "mittel": [
+    0.1201,
+    0.0717,
+    0.0408
+   ],
+   "rau": 0.656,
+   "quelle": "https://polyhaven.com/a/weathered_brown_planks",
+   "urheber": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "holz",
+   "meter": 1.5,
+   "mittel": [
+    0.0459,
+    0.0068,
+    0.0011
+   ],
+   "rau": 0.236,
+   "quelle": "https://polyhaven.com/a/wood_table_001",
+   "urheber": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "sperrholz",
+   "meter": 0.5,
+   "mittel": [
+    0.2143,
+    0.1206,
+    0.05
+   ],
+   "rau": 0.751,
+   "quelle": "https://polyhaven.com/a/plywood",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "blech",
+   "meter": 0.5,
+   "mittel": [
+    0.0459,
+    0.03,
+    0.0087
+   ],
+   "rau": 0.591,
+   "quelle": "https://polyhaven.com/a/metal_plate",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "lack",
+   "meter": 1.0,
+   "mittel": [
+    0.0463,
+    0.0714,
+    0.0301
+   ],
+   "rau": 0.505,
+   "quelle": "https://polyhaven.com/a/green_metal_rust",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "rost",
+   "meter": 1.0,
+   "mittel": [
+    0.4206,
+    0.2937,
+    0.1371
+   ],
+   "rau": 0.424,
+   "quelle": "https://polyhaven.com/a/rusty_metal_02",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "stoff",
+   "meter": 0.1,
+   "mittel": [
+    0.0782,
+    0.1709,
+    0.2777
+   ],
+   "rau": 0.815,
+   "quelle": "https://polyhaven.com/a/denim_fabric",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "leder",
+   "meter": 0.4,
+   "mittel": [
+    0.0808,
+    0.023,
+    0.0026
+   ],
+   "rau": 0.664,
+   "quelle": "https://polyhaven.com/a/brown_leather",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "dachziegel",
+   "meter": 2.5,
+   "mittel": [
+    0.3151,
+    0.0843,
+    0.0227
+   ],
+   "rau": 0.917,
+   "quelle": "https://polyhaven.com/a/clay_roof_tiles_02",
+   "urheber": [
+    "Amal Kumar"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "sandstein",
+   "meter": 3.0,
+   "mittel": [
+    0.4557,
+    0.3544,
+    0.2502
+   ],
+   "rau": 0.835,
+   "quelle": "https://polyhaven.com/a/sandstone_blocks_05",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "gras",
+   "meter": 2.0,
+   "mittel": [
+    0.3235,
+    0.2375,
+    0.1033
+   ],
+   "rau": 0.687,
+   "quelle": "https://polyhaven.com/a/leafy_grass",
+   "urheber": [
+    "Charlotte Baglioni"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "kies",
+   "meter": 2.0,
+   "mittel": [
+    0.4249,
+    0.4033,
+    0.3478
+   ],
+   "rau": 0.475,
+   "quelle": "https://polyhaven.com/a/gravel_floor_02",
+   "urheber": [
+    "Jenelle van Heerden",
+    "Dimitrios Savva"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "platten",
+   "meter": 2.12,
+   "mittel": [
+    0.3188,
+    0.2263,
+    0.1518
+   ],
+   "rau": 0.74,
+   "quelle": "https://polyhaven.com/a/pavement_02",
+   "urheber": [
+    "Dario Barresi",
+    "Charlotte Baglioni"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "rinde",
+   "meter": 1.0,
+   "mittel": [
+    0.1267,
+    0.1029,
+    0.0599
+   ],
+   "rau": 0.904,
+   "quelle": "https://polyhaven.com/a/bark_brown_02",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "marmor",
+   "meter": 1.5,
+   "mittel": [
+    0.4508,
+    0.3445,
+    0.197
+   ],
+   "rau": 0.507,
+   "quelle": "https://polyhaven.com/a/marble_01",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "fliesen",
+   "meter": 3.0,
+   "mittel": [
+    0.2066,
+    0.1709,
+    0.1559
+   ],
+   "rau": 0.508,
+   "quelle": "https://polyhaven.com/a/floor_tiles_06",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "dielen",
+   "meter": 1.7,
+   "mittel": [
+    0.2205,
+    0.1166,
+    0.0517
+   ],
+   "rau": 0.473,
+   "quelle": "https://polyhaven.com/a/wood_floor",
+   "urheber": [
+    "Dimitrios Savva"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "erde",
+   "meter": 1.3,
+   "mittel": [
+    0.1366,
+    0.0957,
+    0.0319
+   ],
+   "rau": 0.922,
+   "quelle": "https://polyhaven.com/a/brown_mud_leaves_01",
+   "urheber": [
+    "Rob Tuytel"
+   ],
+   "lizenz": "CC0-1.0"
+  },
+  {
+   "name": "sand",
+   "meter": 2.48,
+   "mittel": [
+    0.2951,
+    0.1614,
+    0.072
+   ],
+   "rau": 0.79,
+   "quelle": "https://polyhaven.com/a/gravelly_sand",
+   "urheber": [
+    "Dario Barresi"
+   ],
+   "lizenz": "CC0-1.0"
+  }
+ ]
+}

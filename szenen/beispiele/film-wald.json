@@ -1,0 +1,8 @@
+{ "name": "wald", "rhythmus": "treibend", "welt": {"fuellung":"dense spruce forest, windy morning"},
+  "szenen": { "pfad": { "sekunden": 5, "objekte": {
+    "runner": {"form":"person.man","text":"the runner!","besetzung":"lean man, 30, short black hair, stubble, dark blue windbreaker, black trousers, orange sneakers","weg":"0 0.6 -11 run durch | 1.6 -0.2 -5 | 3 0.5 0 | 5 -0.4 8 durch","schaut":"0 0 1.5 10 | 1.4 -4 1 -14 | 2.2 0 1.5 14"} },
+    "handlung": {"runner":"..1.4 he sprints along the path | 1.4..2.2 he glances back over his shoulder | 2.2.. he runs on, faster"} } },
+  "einstellungen": [
+    "1.6 vorweg runner amerikanisch>halbnah 35mm hand 0.5 | Someone is behind him.",
+    "3.2 begleiten runner halbnah>nah rechts 28mm hand 0.5 | The trunks whip past, he runs harder.",
+    "5 stand runner amerikanisch>halbnah 28mm froschperspektive vorn_rechts hand 0.3 | He flies past us." ] }

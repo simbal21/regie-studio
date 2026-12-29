@@ -1,0 +1,30 @@
+{
+  "name": "beispiel-tempo", "sekunden": 4, "leben": 1, "stil": "35mm film footage, bright low sun, crisp shadows",
+  "ort": "dusty country track along a meadow",
+  "objekte": {
+    "dog": {
+      "form": "animal.dog", "farbe": "#8a5a34",
+      "weg": [{ "t": 0, "ort": [-14, 0, 0], "durch": true }, { "t": 4, "ort": [14, 0, 0], "gang": "run", "durch": true }],
+      "tags": [{ "text": "a lean brown dog racing at full stretch, ears back", "muss": true }]
+    },
+    "grass": {
+      "form": "prop.bush", "ort": [0, 0, 1.6], "groesse": 0.28,
+      "schwarm": { "art": "gruppe", "anzahl": 20, "raum": [30, 0, 0.4], "streuung": 0.3 },
+      "tags": [{ "text": "tall dry grass tufts, blurred by speed" }]
+    },
+    "posts": {
+      "form": "prop.fence", "ort": [0, 0, -3],
+      "schwarm": { "art": "gruppe", "anzahl": 14, "raum": [34, 0, 0.1] },
+      "tags": [{ "text": "a weathered wooden fence" }]
+    },
+    "trees": {
+      "form": "prop.tree", "ort": [0, 0, -14], "groesse": 1.6,
+      "schwarm": { "art": "gruppe", "anzahl": 12, "raum": [60, 0, 10], "streuung": 0.3 },
+      "tags": [{ "text": "a line of poplar trees" }]
+    }
+  },
+  "kamera": {
+    "halterung": "steadicam", "staerke": 0.3,
+    "fahrten": [{ "art": "begleiten", "motiv": "dog", "groesse": "total", "winkel": "tief", "mm": 28, "platz": "blickraum" }]
+  }
+}

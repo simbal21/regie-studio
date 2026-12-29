@@ -1,0 +1,9 @@
+{ "name": "raumstation", "rhythmus": "erzaehlend", "welt": {"fuellung":"cluttered corridor of an old space station"},
+  "szenen": { "gang": { "sekunden": 5, "momente": {"knall":2}, "objekte": {
+    "engineer": {"form":"person.woman","text":"the engineer!","besetzung":"woman, 45, short grey hair, grey t-shirt, orange work trousers, black boots","weg":"0 0.2 -7 walk durch | knall 0.1 -4.2 stand bremsend | 2.6 0.1 -4.2 | 5 -0.2 3.4 run anziehend durch","schaut":"0 0 1.4 4 | knall 0 2.4 3 | 2.6 0 1.4 9"},
+    "case": {"form":"prop.briefcase","an":"engineer.handL","text":"scratched red tool case"} },
+    "stoesse": [{"t":"knall","ort":[0,2,9],"staerke":0.5}],
+    "handlung": {"engineer":"..knall she walks her round | knall..2.6 a bang, she freezes and looks up | 2.6.. she runs toward it"} } },
+  "einstellungen": [
+    "2.6 vorweg engineer amerikanisch>nah 35mm hand 0.4 | Routine, then a bang.",
+    "5 vorweg engineer halbtotal>halbnah 24mm tief hand 0.6 | She runs, straight at us." ] }
