@@ -26,6 +26,34 @@ Claude builds the scene, the camera and the motion, shows you a storyboard, and 
 
 "Regie" is German for directing a film.
 
+## Claude directs, the engine does the heavy lifting
+
+Claude has become good at 3D space, timing and code. regie is built to use that. Claude makes the decisions, as roughly or as finely as a shot needs, and the engine works out the rest.
+
+![Left: a woman on an empty grey floor. Right: the same woman in a full old town lane](media/one-line.jpg)
+
+*Left: one person and a path. Right: the same scene file plus one line. regie built the lane around her. This is the grey engine view, nothing is painted yet.*
+
+**Claude keeps the fine control.** It can place a single object, set a pose at an exact second, or key the camera by hand. What Claude sets itself wins over what the engine fills in. If something does not exist yet, Claude writes it as Three.js code, with moving parts.
+
+**The engine takes the work off its hands.**
+
+| Claude decides | The engine does |
+|---|---|
+| "a narrow old town lane after rain, evening" | builds houses, props, passers-by and light around the action, for 22 kinds of places |
+| "walk ahead of her, then go in close" | calculates distance, height, aim and speed, for 17 camera moves |
+| "red coat, worn yellow plaster" | steers each text to its own object and its own seconds |
+| is the shot ready? | looks for hidden people, cut-off heads, sliding feet and missed grips, and estimates the painting time |
+| what should be heard? | lists every step and hit with its second, distance and side, so Claude can build the sound |
+| did the painting work? | compares the video with the scene: wrong limbs, invented people, jumps |
+| "only change her coat" | repaints what is different (early, see [Honest status](#honest-status)). Look, sound and cut change without painting |
+
+**That saves your Claude plan.** Claude writes short scene files instead of every wall and every camera position. The 35-second cliff film took under 1% of my weekly Claude Max usage.
+
+**Everything except Claude runs on your Mac:** the 3D engine, the motion, the video model, the checks, the sound and the cut. There is no price per clip.
+
+How each part works, and how far it has been tried: [docs/ENGINE.md](docs/ENGINE.md).
+
 ## Outcomes
 
 Two finished films. All pictures are AI-generated. **The previews stutter, the films do not.**
