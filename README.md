@@ -58,7 +58,7 @@ How each part works, and how far it has been tried: [docs/ENGINE.md](docs/ENGINE
 
 Two finished films. All pictures are AI-generated. **The previews stutter, the films do not.**
 
-**Both are first tries.** One brief for each film, and I asked for no corrections. Claude checked its own work on the way and repainted what failed. If you give Claude more time, you can get better results. I left them like this on purpose: I want to show something realistic, closer to the low end of what you can expect.
+**One brief for each film, no corrections from me.** Claude checked its own work on the way and repainted what failed. If you give Claude more time, you can get better results. I left them like this on purpose: I want to show something realistic, closer to the low end of what you can expect.
 
 ### Launch film: "Do anything"
 
